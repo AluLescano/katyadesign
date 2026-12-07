@@ -14,9 +14,9 @@
     "@fortawesome/free-solid-svg-icons": "^7.1.0",
     "@fortawesome/react-fontawesome": "^3.1.0",
     "clsx": "^2.1.1",
-    "next": "16.0.9",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "next": "^16.5.1",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
     "sass": "^1.94.0"
   },
   "devDependencies": {
@@ -27,7 +27,7 @@
     "autoprefixer": "^10.4.22",
     "baseline-browser-mapping": "^2.10.16",
     "eslint": "^9",
-    "eslint-config-next": "16.0.3",
+    "eslint-config-next": "^16.5.1",
     "postcss": "^8.5.6",
     "prettier": "^3.6.2",
     "tailwindcss": "^4.1.17",
