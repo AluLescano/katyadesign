@@ -1,0 +1,51 @@
+@use "../assets/scss/variables" as vars;
+
+// Same frame as every other section: hangs off the navbar, soft-gray border, same margins
+.editorWindow {
+  margin: -0.1rem 1.25rem 0;
+  border: 0.1rem solid vars.$soft-gray;
+  border-top: none;
+  backdrop-filter: blur(5px);
+  margin-bottom: 6rem;
+
+  // The shared Tab draws its own top/right borders; line it up with this frame
+  > div:first-child {
+    border-right: none;
+  }
+}
+
+// Solid editor pane (Nano's line-number background), so the text stays readable
+.editorPane {
+  background-color: rgba(vars.$bg-dark, 0.96);
+  border-top: 0.1rem solid vars.$soft-gray;
+}
+
+.doc {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 2.5rem 2.5rem 3rem;
+  color: rgba(vars.$white, 0.85);
+}
+
+.statusBar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+  padding: 0.25rem 1rem;
+  border-top: 0.1rem solid vars.$soft-gray;
+  background-color: vars.$bg-darker;
+  color: rgba(vars.$white, 0.6);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 1024px) {
+  .editorWindow {
+    margin: -0.1rem 0.5rem 6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .doc {
+    padding: 1.5rem 1.25rem 2rem;
+  }
+}

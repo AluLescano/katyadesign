@@ -38,3 +38,14 @@ export const aboutTabConfig: TabRouteMap = {
     closable: true
   }
 }
+
+/**
+ * Tab configurations for the apps' legal pages (app/(apps))
+ */
+export const appsTabConfig: TabRouteMap = {
+  '/aldia/privacidad': {
+    path: '/aldia/privacidad',
+    label: 'privacidad.md',
+    closable: false,
+  },
+}

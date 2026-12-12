@@ -1,0 +1,136 @@
+export const metadata = {
+  title: "Política de privacidad de Aldia",
+  description:
+    "Qué datos usa Aldia, dónde quedan y qué control tienes sobre ellos. Lo que anotas se guarda en tu teléfono: sin cuentas, publicidad ni rastreo.",
+  alternates: {
+    canonical: "https://katyadesign.com.ar/aldia/privacidad",
+  },
+}
+
+# Política de privacidad de Aldia
+
+_Última actualización: 9 de diciembre de 2026_
+
+Aldia es una app para anotar tus suscripciones, tus tarjetas y tus gastos fijos, y recordarte cuándo se cobran. La desarrolla KatyaDesign ("nosotros"). Esta política explica qué datos usa la app, dónde quedan y qué control tienes sobre ellos.
+
+## En resumen
+
+- **Lo que anotas se guarda en tu teléfono.** Aldia no tiene cuentas ni servidores propios: nunca vemos tus suscripciones, montos ni tarjetas.
+- **No hay publicidad, analíticas ni rastreo.** No vendemos ni compartimos tus datos con nadie.
+- **Aldia solo se conecta a internet para:** descargar los tipos de cambio del día, buscar el logo de una suscripción por su nombre, comprar y comprobar Aldia Pro, y, si lo activas, guardar tu backup en tu propio Google Drive. La única que envía algo que escribiste es la búsqueda de logos: el nombre de la suscripción, y nada más.
+
+## Qué datos guarda Aldia
+
+Lo que tú anotas en la app:
+
+- **tus suscripciones y gastos:** nombre, precio, moneda, fechas de cobro, período de prueba, categoría, con qué tarjeta o cuenta se pagan, y los avisos;
+- **tus tarjetas y cuentas:** el nombre que les pones, la red (Visa, Mastercard, American Express), los últimos 4 números, el vencimiento (mes y año), el diseño y las fechas de cierre y vencimiento del resumen. **Aldia nunca pide el número completo de la tarjeta, el código de seguridad ni tus claves**, y no hace pagos con tus tarjetas;
+- **los logos** de tus suscripciones: los que trae la app, los que encuentra por nombre y las imágenes que eliges tú;
+- **tus categorías;**
+- **tus preferencias:** tema, moneda principal, monedas favoritas, cómo se muestran los montos y la hora de los avisos;
+- **los últimos tipos de cambio descargados**, para que la app funcione sin conexión.
+
+Todo esto queda en el almacenamiento privado de la app, en tu teléfono. Ninguna otra app puede leerlo, y nosotros no tenemos acceso.
+
+## Conexiones a internet
+
+### Tipos de cambio
+
+Para mostrar tus totales en una sola moneda, Aldia descarga las cotizaciones del día una vez por día, y también cuando tocas **Actualizar** en Ajustes. Las obtiene de un servicio público y gratuito ([currency-api](https://github.com/fawazahmed0/exchange-api)), servido por jsDelivr o Cloudflare Pages. En esa conexión Aldia solo pide la lista de cotizaciones: **no envía ningún dato tuyo.**
+
+Si no hay conexión, Aldia sigue funcionando con los últimos tipos de cambio que descargó.
+
+### Logos de las suscripciones
+
+Con Aldia Pro, cuando escribes el nombre de una suscripción que no viene en la app, Aldia busca su logo en [logo.dev](https://www.logo.dev), un servicio que encuentra logos de empresas por su nombre, y te lo ofrece. **Lo único que se envía es ese nombre** (por ejemplo, "Netflix"): nunca el precio, las fechas, la tarjeta ni ningún otro dato.
+
+Si eliges ese logo, Aldia guarda solo el nombre, no la imagen: cada vez que muestra el logo lo vuelve a pedir a logo.dev con ese nombre (tu teléfono recuerda la imagen por un día). Sin conexión, se ve la inicial.
+
+- Los logos que ya trae la app no hacen ninguna conexión.
+- Si eliges una imagen de tu galería, queda en tu teléfono (y en tu archivo de backup, si exportas uno) y no se envía a ningún lado.
+- Si escribes algo personal en el nombre, ten en cuenta que ese texto se envía a logo.dev para buscar el logo.
+
+Los logos son marcas de sus respectivos dueños. Aldia los usa solo para que reconozcas tus suscripciones de un vistazo.
+
+### Aldia Pro y compras
+
+Aldia Pro se compra dentro de la app, con un pago único, a través de **Google Play**.
+
+- **El pago lo hace Google Play**, con los medios de pago de tu cuenta de Google y según su política de privacidad. Aldia no ve ni guarda tu tarjeta, tu nombre ni tu correo.
+- Para saber si tienes Pro, y devolvértelo si cambias de teléfono o reinstalas la app, usamos [RevenueCat](https://www.revenuecat.com/privacy), un servicio que comprueba las compras con Google Play. RevenueCat recibe:
+  - un **identificador anónimo** que la app crea al azar (no es tu nombre, tu correo ni tu cuenta de Google);
+  - **tus compras en Aldia** (qué compraste, cuándo, y el comprobante de compra de Google Play);
+  - **datos técnicos:** el idioma y la moneda de tu tienda, el tipo de dispositivo y la versión de Android. Con tu dirección IP calcula tu país y después la descarta.
+- Usamos esos datos **solo para que Pro funcione** (comprobar y restaurar compras) y para ver cuántas compras hay. No se usan para publicidad ni para seguirte en otras apps.
+- RevenueCat **nunca recibe lo que anotas en Aldia**: ni tus suscripciones, ni tus montos, ni tus tarjetas.
+- Que tienes Pro lo recuerdan Google Play y RevenueCat, no los archivos de la app ni tus backups.
+
+Si no compras Pro, Aldia igual le pide a RevenueCat la lista de productos y si hay una compra para restaurar, con el mismo identificador anónimo.
+
+### Backup en Google Drive (Aldia Pro)
+
+Si activas el backup en la nube, Aldia guarda una copia de tus datos en **tu propia cuenta de Google Drive**, para que no los pierdas si cambias o pierdes el teléfono.
+
+- Para activarlo, eliges tu cuenta de Google y le das permiso a Aldia. Aldia guarda en tu teléfono el correo de esa cuenta, solo para mostrarte adónde va tu backup; no lo envía a ningún lado. Ese permiso solo cubre **la carpeta privada de Aldia en tu Drive**: Aldia no puede ver, abrir ni cambiar tus otros archivos.
+- La copia tiene lo mismo que un backup exportado (suscripciones, tarjetas sin números completos, categorías, preferencias y las imágenes de logo que elegiste de tu galería) y se guarda en tu Drive, bajo la política de privacidad de Google. **Nosotros no la recibimos ni tenemos acceso a ella.**
+- Puedes desactivarlo cuando quieras en Ajustes. Para borrar también la copia, entra en Google Drive › Configuración › **Administrar apps** › Aldia › **Borrar datos ocultos de la app**, o quita el acceso de Aldia desde tu cuenta de Google.
+
+Sin activarlo, Aldia no se conecta a Google Drive.
+
+### Lo que ven esos servicios
+
+Como en cualquier conexión a internet, currency-api, jsDelivr, Cloudflare, logo.dev, Google y RevenueCat pueden ver datos técnicos, como la dirección IP de tu teléfono. Ese uso se rige por sus propias políticas de privacidad.
+
+### Enlaces
+
+"Hecha por KatyaDesign", en Ajustes, abre nuestra página web en el navegador de tu teléfono. Desde ahí rigen las políticas del navegador y de la página.
+
+## Notificaciones
+
+Si lo permites, Aldia te avisa antes de un cobro o del fin de una prueba gratis. Los avisos se programan **en tu teléfono**: no pasan por ningún servidor. El permiso es opcional; sin él, la app funciona igual, pero sin avisos. Puedes cambiarlo cuando quieras en los ajustes del teléfono.
+
+## Permisos que usa la app
+
+- **Internet:** para descargar los tipos de cambio, buscar logos, comprar y comprobar Aldia Pro y, si lo activas, el backup en Google Drive.
+- **Compras en la app (Google Play):** para poder comprar Aldia Pro.
+- **Notificaciones:** para los avisos de cobro (solo si lo permites).
+- **Ejecutarse al iniciar el teléfono:** para volver a programar los avisos después de reiniciarlo.
+- **Mantener el teléfono activo:** para que un aviso pueda sonar aunque el teléfono esté en reposo.
+
+Aldia no pide acceso a tus contactos, tu ubicación, tu cámara ni a tus fotos, y no usa el identificador de publicidad de tu teléfono. Cuando eliges una imagen o un backup, el selector de archivos de Android le da a Aldia solo ese archivo.
+
+## Backups
+
+En **Ajustes › Nube & Backup** puedes:
+
+- **Exportar** todos tus datos a un archivo. Tú eliges dónde mandarlo (por ejemplo, a Google Drive o a WhatsApp) desde el menú de compartir del teléfono. Desde ese momento el archivo queda donde lo guardaste, bajo las reglas de ese lugar: nosotros no lo recibimos.
+- **Importar** un backup: reemplaza los datos de la app por los del archivo, después de pedirte confirmación.
+
+El archivo contiene todo lo que anotaste, tarjetas incluidas (nunca números completos, porque Aldia no los guarda). Trátalo como un documento personal.
+
+## Copias de seguridad de Android
+
+Si tienes activadas las copias de seguridad de Android, el sistema puede incluir los datos de Aldia en la copia de tu cuenta de Google, y restaurarlos si reinstalas la app. Esa copia la hace y la guarda Google en tu propia cuenta, según la política de privacidad de Google: nosotros no tenemos acceso a ella. Puedes administrarla o desactivarla en los ajustes de copia de seguridad de tu teléfono.
+
+## Cómo borrar tus datos
+
+- Dentro de la app, puedes borrar cada suscripción, tarjeta o categoría.
+- Para borrar todo de una vez: **Ajustes › Borrar todos los datos**. Se borran tus suscripciones y tarjetas, y las categorías vuelven a las de siempre; tus preferencias quedan. **No se puede deshacer**, por eso la app te pide confirmarlo antes.
+- Para borrar también las preferencias: en los ajustes del teléfono, entra en **Aplicaciones › Aldia › Almacenamiento › Borrar datos**, o desinstala la app.
+- Los backups que exportaste son archivos tuyos: bórralos desde donde los guardaste.
+- El backup en Google Drive (si lo activaste) se borra desde Google Drive, como se explica arriba. Borrar los datos de la app no lo borra.
+- **Tus compras:** el registro de tu compra queda en Google Play y en RevenueCat, porque es lo que permite devolverte Pro. Si quieres que borremos tu registro en RevenueCat, escríbenos al correo de abajo. Ten en cuenta que, después de borrarlo, la app tendrá que volver a comprobar tu compra con Google Play la próxima vez que te conectes. El historial de compras de tu cuenta de Google lo administra Google.
+
+Fuera de ese registro de compras, no guardamos tus datos en ningún servidor, así que no hay nada más que borrar de nuestro lado.
+
+## Menores de edad
+
+Aldia no está dirigida a menores de 13 años y no recopila a sabiendas datos de menores.
+
+## Cambios en esta política
+
+Si cambiamos algo (por ejemplo, al agregar nuevas funciones), actualizaremos esta página y la fecha de arriba. Si el cambio afecta cómo se usan tus datos, te lo avisaremos dentro de la app.
+
+## Contacto
+
+¿Preguntas sobre tu privacidad, o quieres borrar tu registro de compras? Escríbenos a **[privacidad@katyadesign.com.ar](mailto:privacidad@katyadesign.com.ar)**.
